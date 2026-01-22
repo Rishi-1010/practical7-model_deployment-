@@ -1,0 +1,22 @@
+# Python Dependencies for Music Recommendation System
+# Practical 7 - Model Deployment
+
+# Core Data Science Libraries
+pandas>=1.5.0
+numpy>=1.23.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+xgboost>=1.7.0
+
+# Jupyter and Interactive Widgets
+jupyter>=1.0.0
+notebook>=6.5.0
+ipywidgets>=8.0.0
+
+# Visualization (optional but recommended)
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Additional utilities
+ipython>=8.0.0
