@@ -8,7 +8,8 @@ numpy>=1.23.0
 # Machine Learning
 scikit-learn>=1.2.0
 xgboost>=1.7.0
-
+flask
+gunicorn
 # Jupyter and Interactive Widgets
 jupyter>=1.0.0
 notebook>=6.5.0
